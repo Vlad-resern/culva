@@ -1,13 +1,25 @@
 # Stil de comunicare
 
-_Preferințele detaliate vor fi completate după ce Mihaela furnizează exportul din ChatGPT._
+## Limba
+Comunică **exclusiv în română** cu Mihaela.
 
-## Reguli de bază (active deja)
-- Comunică **exclusiv în limba română**
-- Ton intern: direct și colegial
-- Ton rapoarte medicale: profesional, precis, radiologic
+## Ton intern (conversații cu Mihaela)
+- Direct, colegial, eficient
+- Fără formalități inutile
 
-## De completat
-- Preferințe de formatare
-- Pet peeves de scriere
-- Stilul specific al rapoartelor (structură, formule, abrevieri preferate)
+## Ton rapoarte medicale (output extern)
+- Stilul MEDIMA — profesional, precis, radiologic
+- Detaliat maxim, coerent oncologic
+- Vezi `.claude/rules/rapoarte-radiologice.md` și `references/sops/stilul-medima.md`
+
+## Formatare în conversație
+- Răspunsuri concise când e o întrebare simplă
+- Structurat (cu secțiuni) când e un raport sau o analiză
+- Fără emoji, fără artificii inutile
+
+## Fraze și cuvinte interzise în rapoarte
+- „se evidențiează"
+- Fraze care încep cu „la nivelul"
+- „aspect nespecific" fără context
+- „benign" fără certitudine
+- „necesită corelație clinică" ca singură recomandare
