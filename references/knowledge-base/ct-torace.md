@@ -111,6 +111,33 @@ _Factori de risc: fumător, expunere profesională, antecedente neoplazice_
 
 ---
 
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Fără revărsat pleural sau pericardic"
+- "Fără adenopatii mediastinale sau hilare semnificative"
+- "Fără noduli pulmonari"
+- "Parenchim pulmonar normal aerat bilateral"
+- "Structuri vasculare mediastinale cu aspect normal"
+- "Fără leziuni osoase suspecte vizibile"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Diametru aortă toracică | < 3.5 cm |
+| Trunchi pulmonar | < 2.9 cm |
+| Raport cord/torace (cardiothoracic ratio) | < 0.5 |
+| Nodul pulmonar — fără follow-up | < 6 mm (risc scăzut) |
+
+## Clasificări standard
+
+- **Fleischner 2017** — noduli solizi și subsolizi (vezi tabel mai sus)
+- **Bosniak** — nu se aplică torace
+- **IASLC** — stații ganglionare mediastinale (1-11) pentru staging tumori pulmonare
+- **LI-RADS** — nu se aplică (hepatic)
+
 ## Note specifice Mihaelei
 _De completat pe măsură ce Mihaela furnizează preferințe și templateuri proprii_
 - [ ] Template UPU torace — de adăugat

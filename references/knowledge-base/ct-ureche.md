@@ -153,6 +153,45 @@ Recomandare: [pre-operator FESS / IRM pentru caracterizare masă / follow-up]
 
 ---
 
+## Clasificarea fracturilor os temporal — detaliată
+
+### Clasificare clasică
+| Tip | Direcție | Finding frecvent |
+|-----|----------|-----------------|
+| Longitudinală | Paralelă cu axul lung al pietrosului | Hemotimpan, hipoacuzie de transmisie, paralizie facială tardivă |
+| Transversală | Perpendiculară pe axul pietrosului | Hipoacuzie neurosenzorială, paralizie facială imediată |
+| Mixtă (oblică) | Componentă din ambele | Combinație de semne |
+
+### Clasificare modernă (preferată)
+- **Otic capsule-sparing** — fractura ocolește labirintul osos → prognostic mai bun
+- **Otic capsule-violating** — fractura trece prin cohlee/canale semicirculare → pierdere de auz neurosenzorială, risc paralizie facială
+
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Conductele auditive externe bilateral libere, cu pereți osoși integri"
+- "Cavitățile timpanice bilateral aerate, fără opacifiere sau masă tisulară"
+- "Lanț osicular cu aspect normal bilateral"
+- "Fără eroziune de scutum bilateral"
+- "Canal facial fără dehiscențe semnificative" (sau: notează dehiscența ca varianta anatomică)
+- "Cohlee și canale semicirculare bilateral cu structură normală, fără semne de otoscleroză"
+- "Fără semne de dehiscență de canal semicircular superior bilateral"
+- "Conductele auditive interne bilateral cu calibru simetric și normal"
+- "Mastoide bilateral bine pneumatizate, fără opacifiere"
+- "Tegmen tympani și mastoidian integral bilateral"
+- "Bulb jugular și canal carotidian cu aspect normal, fără dehiscențe"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Conduct auditiv intern (CAI) — diametru | 4-8 mm |
+| Asimetrie CAI semnificativă | > 2 mm diferență |
+| Apeduct vestibular — larg (patologic) | > 1.5 mm la punctul median |
+| Cohlee — număr tururi | 2.5-2.75 |
+| Dehiscență canal facial porțiunea timpanică | Normal în 15-20% (varianta anatomică!) |
+
 ## Note specifice Mihaelei
 - [ ] Template privat os temporal — de adăugat
 - [ ] Formule preferate — de adăugat

@@ -127,6 +127,34 @@ _Clasificare TIRADS pentru noduli tiroidieni dacă relevant_
 
 ---
 
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Fără adenopatii cervicale semnificative pe nivelele I-VII bilateral"
+- "Glanda tiroidă cu dimensiuni și structură normale bilateral, fără noduli"
+- "Artere carotide fără stenoze semnificative, fără plăci calcificate relevante"
+- "Vene jugulare interne permeabile bilateral"
+- "Spațiul retrofaringian cu lățime normală, fără colecție"
+- "Căi aeriene superioare libere"
+- "Coloana cervicală fără leziuni acute vizibile"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Tiroid — lob | ~4×2×2 cm |
+| Tiroid — istm grosime | < 5 mm |
+| Spațiu retrofaringian la C2 | < 6 mm lățime |
+| Ganglioni cervicali — axa scurtă | < 10 mm (nivel II < 11 mm) |
+| Coledoc (dacă vizibil) | — |
+
+## Clasificări standard
+
+- **AJCC / AAO-HNS** — nivele ganglionare cervicale I-VII (obligatoriu pentru staging tumori)
+- **ACR TI-RADS** — clasificarea nodulilor tiroidieni (TR1-TR5)
+- **AJCC TNM** — staging tumori cap-gât
+
 ## Note specifice Mihaelei
 - [ ] Template privat gât — de adăugat
 - [ ] Template UPU gât (traumatism, abces) — de adăugat

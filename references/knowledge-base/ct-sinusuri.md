@@ -133,6 +133,36 @@ _Scor > 12 = sinuzită severă_
 
 ---
 
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Sinusuri maxilare, frontale, etmoidale și sfenoidal bilateral cu aerare normală"
+- "Complexe ostio-meatal bilateral permeabile"
+- "Sept nazal pe linia mediană, fără deviere semnificativă" (sau tipul de deviere)
+- "Fără concha bullosa"
+- "Lamela papiracea intactă bilateral"
+- "Fără variante anatomice cu risc chirurgical (celule Haller, Onodi)"
+- "Clasificare Keros: tip [I/II/III] bilateral"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Mucoasă sinusală — grosime | < 3 mm |
+| Apeduct vestibular (dacă vizibil) | < 1.5 mm la punctul median |
+| Keros tip I | Fosă olfactivă 1-3 mm adâncime |
+| Keros tip II | 4-7 mm (cel mai frecvent) |
+| Keros tip III | > 8 mm (risc chirurgical crescut) |
+
+## Interpretare scor Lund-Mackay
+
+| Scor | Severitate |
+|------|-----------|
+| 0-4 | Ușor |
+| 5-12 | Moderat |
+| > 12 | Sever |
+
 ## Note specifice Mihaelei
 - [ ] Template privat sinusuri — de adăugat
 - [ ] Template UPU sinusuri (traumatism, complicații) — de adăugat

@@ -124,6 +124,33 @@ Recomandare: [urgentă dacă AVC/hemoragie / follow-up / IRM pentru caracterizar
 
 ---
 
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Fără leziuni focale de parenchim cerebral, hipo- sau hiperdense"
+- "Sistem ventricular cu dimensiuni normale, simetric, fără hidrocefalie"
+- "Fără deviere de linie mediană"
+- "Cisterne bazale libere"
+- "Fără colecție extra-axială (epidurală sau subdurală)"
+- "Calotă craniană intactă, fără fractură"
+- "Diferențiere substanță cenușie/albă păstrată"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Ventriculul III lățime | < 5 mm |
+| Herniere amigdale cerebeloase (Chiari) | < 5 mm sub linia McRae |
+| Densitate hemoragie acută | 60-80 HU |
+
+## Clasificări standard
+
+- **ASPECTS** (Alberta Stroke Program Early CT Score) — pentru AVC ischemic acut (scor 0-10)
+- **Fisher modificat** — pentru hemoragie subarahnoidiană (scor 1-4)
+- **Fazekas** — leucoaraioza (grad I-III)
+- **Evans index** — hidrocefalie (raport ventriculi laterali / diametru intern cranian > 0.3)
+
 ## Note specifice Mihaelei
 - [ ] Template UPU cap — de adăugat
 - [ ] Template privat cap — de adăugat

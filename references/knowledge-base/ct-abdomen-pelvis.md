@@ -147,6 +147,43 @@ X. [Recomandare: follow-up la X luni / corelație cu markeri / biopsie / etc.]
 
 ---
 
+## Elemente obligatorii de menționat chiar dacă sunt normale
+
+```
+- "Ficat cu dimensiuni și structură normale, fără leziuni focale"
+- "Fără dilatație a sistemului biliar intra/extrahepatic"
+- "Pancreas omogen, duct Wirsung nedecelat / cu calibru normal"
+- "Suprarenale bilateral cu aspect normal"
+- "Rinichi bilateral cu dimensiuni, contur și captare de contrast normale, fără litiază sau dilatație"
+- "Fără adenopatii retroperitoneale sau mezenterice semnificative"
+- "Fără lichid liber intraperitoneal"
+- "Aorta abdominală cu calibru normal, fără anevrism"
+```
+
+## Valori normale de referință
+
+| Structură | Normal |
+|-----------|--------|
+| Ficat (LLD craniocaudal) | < 15-16 cm |
+| Coledoc (CBP) | < 7 mm (< 10 mm post-colecistectomie) |
+| Duct Wirsung | < 3 mm |
+| Splina (LLD) | < 12-13 cm |
+| Suprarenale — grosime corp | < 10 mm |
+| Adenom suprarenal — densitate nativă | < 10 HU |
+| Rinichi (LLD) | 9-12 cm |
+| Aortă abdominală | < 3 cm (anevrism > 3 cm) |
+| Ganglioni retroperitoneali — axa scurtă | < 10 mm |
+| Perete intestin subțire | < 3 mm |
+| Kalibre intestin subțire | < 3 cm |
+| Calibru colon | < 6 cm (cec < 9 cm) |
+| Vezică biliară — perete | < 3 mm |
+
+## Clasificări standard
+
+- **Bosniak** — chisturi renale (I, II, IIF, III, IV) — vezi tabel mai sus
+- **LI-RADS** — leziuni hepatice pe fundal de ciroză / hepatopatie cronică
+- **RECIST 1.1** — evaluare leziuni țintă în oncologie
+
 ## Note specifice Mihaelei
 _De completat pe măsură ce Mihaela furnizează preferințe și templateuri proprii_
 - [ ] Template UPU abdomen — de adăugat
