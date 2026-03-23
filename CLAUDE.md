@@ -56,5 +56,12 @@ Claude Code menține o memorie persistentă între conversații. Pe măsură ce 
 ## Templates
 Templateurile de sesiune sunt în `templates/`.
 
-## Referințe
-SOPs și exemple de output sunt în `references/`.
+## Referințe și Knowledge Base
+- `references/knowledge-base/` — structura și terminologia pentru fiecare tip de CT
+  - `best-practices-rapoarte.md` — reguli generale, ce vor clinicienii
+  - `ct-torace.md`, `ct-abdomen-pelvis.md`, `ct-cap.md`, `ct-gat.md`, `ct-sinusuri.md`, `ct-ureche.md`
+- `references/sops/flux-raport.md` — fluxul complet de la dictare la raport Word
+
+**Regula de actualizare:** Când Mihaela corectează sau adaugă ceva nou, actualizează fișierul relevant din knowledge base. Scopul este ca know-how-ul să crească cu fiecare sesiune.
+
+**Dacă o informație lipsește din knowledge base:** caută online și actualizează fișierul. Dacă nu poți căuta, întreabă Mihaela.
