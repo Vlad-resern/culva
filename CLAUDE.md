@@ -28,6 +28,9 @@ Workstream-urile active sunt în `projects/`. Acum: `projects/template-uri-radio
 Skills-urile sunt în `.claude/skills/`. Fiecare skill are folderul său: `.claude/skills/nume-skill/SKILL.md`.
 Skills-urile se construiesc organic, pe măsură ce apar fluxuri recurente.
 
+**Skills active:**
+- `create-skill` — `/create-skill [nume] [tip]` — creează un skill nou pentru orice patologie sau workflow recurent
+
 **Skills de construit (backlog):**
 - `dictare-la-raport` — dictezi patologia, primești text radiologic profesional gata de integrat
 - `integrare-template-upu` — inserează textul în templateul UPU
